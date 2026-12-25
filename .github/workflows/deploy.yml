@@ -109,7 +109,7 @@ jobs:
           echo "MCP configuration files packaged"
 
       - name: Upload MCP config artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: mcp-config
           path: dist/
